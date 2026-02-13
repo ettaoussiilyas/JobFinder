@@ -155,6 +155,10 @@
   background: #f8f8f8;
 }
 
+a.dropdown-item {
+  text-decoration: none;
+}
+
 .logout-btn:hover {
   color: #e53935;
   background: #fef2f2;
