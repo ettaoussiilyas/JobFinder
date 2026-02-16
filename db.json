@@ -1,12 +1,27 @@
 {
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Ilyas",
       "email": "ilyas@gmail.com",
       "password": "ilyas123"
+    },
+    {
+      "id": "2cd0",
+      "name": "Alice Beck",
+      "email": "ali@gmail.com",
+      "password": "ali123"
     }
   ],
   "applications": [],
-  "favorites": []
+  "favorites": [
+    {
+      "id": "8f73",
+      "userId": 1,
+      "offerId": 857805200,
+      "title": "Guest Services Representative",
+      "company": "U.S. Air Forces, Europe",
+      "location": "Mildenhall, United Kingdom"
+    }
+  ]
 }
